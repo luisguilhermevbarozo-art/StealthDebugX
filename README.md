@@ -1,0 +1,1 @@
+esta ferramenta é uma dll usada para 32 bits e 64 bits não é um plugin é para quebrar a barreira de segurança de anti debug da steamAPI.dll feito com a intenção de analisação de código e estudos e não crackeamento mais instruções no arquivo ZIP
